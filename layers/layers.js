@@ -623,7 +623,7 @@ var group_Infrastrcuture = new ol.layer.Group({
                                 title: 'Infrastrcuture'});
 
 var group_TraseJalan = new ol.layer.Group({
-                                    layers: [group_Existing,group_PlanStagging],
+                                    layers: [group_Existing,group_PlanStagging,group_KoridorPTKDP],
                                     fold: "open",
                                     title: "Trase Jalan"}) 
 
